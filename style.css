@@ -27,5 +27,4 @@ li { margin-bottom: 8px; }
 .card > :last-child { margin-bottom: 0; }
 details { border-bottom: 1px solid #3a3d43; }
 summary { padding: 16px 0; color: var(--eye); font-weight: 600; cursor: pointer; }
-.todo { color: var(--tired); font-weight: 600; }
 footer { padding-top: 48px; padding-bottom: 48px; font-size: 15px; }
