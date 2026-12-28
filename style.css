@@ -1,0 +1,31 @@
+@font-face { font-family: Figtree; font-weight: 400; src: url(Figtree-Regular.ttf); font-display: swap; }
+@font-face { font-family: Figtree; font-weight: 600; src: url(Figtree-SemiBold.ttf); font-display: swap; }
+
+/* The app is always dark, so these pages are too. */
+:root { color-scheme: dark; --night: #08090b; --card: #1d1f23; --eye: #f7f3ea; --soft: #bfc2c7; --tired: #ffb547; }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 24px; }
+body { margin: 0; background: var(--night); color: var(--soft); font: 400 17px/1.6 Figtree, system-ui, sans-serif; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; padding: 16px 0; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+nav .name { margin-right: auto; font-size: 20px; }
+nav a[aria-current] { text-decoration: underline; text-underline-offset: 8px; }
+a { color: var(--eye); font-weight: 600; text-underline-offset: 4px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--tired); outline-offset: 4px; border-radius: 4px; }
+.eyes { display: block; width: min(240px, 60vw); margin: 40px 0 32px; }
+h1, h2, h3, strong { color: var(--eye); font-weight: 600; }
+h1 { margin: 0 0 16px; font-size: clamp(36px, 9vw, 52px); line-height: 1.05; text-wrap: balance; }
+h2 { margin: 48px 0 8px; font-size: 24px; line-height: 1.25; }
+h3 { margin: 24px 0 4px; font-size: 17px; }
+p, ul, ol { margin: 0 0 16px; }
+ul, ol { padding-left: 24px; }
+li { margin-bottom: 8px; }
+.lead { font-size: 20px; line-height: 1.5; }
+.card { margin: 32px 0; padding: 24px; background: var(--card); border-radius: 24px; }
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+details { border-bottom: 1px solid #3a3d43; }
+summary { padding: 16px 0; color: var(--eye); font-weight: 600; cursor: pointer; }
+.todo { color: var(--tired); font-weight: 600; }
+footer { padding-top: 48px; padding-bottom: 48px; font-size: 15px; }
